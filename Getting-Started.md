@@ -1,5 +1,7 @@
-Flashing the board
+First startup
 
-Calibration
+Motor Calibration
 
 Installing Illustrator Plugin
+
+gcode exporting process
