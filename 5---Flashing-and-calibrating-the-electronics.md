@@ -10,7 +10,7 @@
     3. Save and close config.h
 8. Set your "tools" settings in Arduino IDE to the following:
 
-￼![Board flash settings](￼https://imgur.com/a/6SpwJMW)
+￼![](￼https://imgur.com/a/6SpwJMW)
 
 9. Open Grbl_Esp32 in the IDE and press "Upload code”.
      1. Consult [this page](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-the-firmware) for troubleshooting.
