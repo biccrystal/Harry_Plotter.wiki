@@ -1,18 +1,19 @@
 1. Download the current version of the [Arduino IDE](https://www.arduino.cc/en/main/software).
 2. Install [ESP32 Board Manager](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md) in Arduino IDE's board Manager Library.
-3. Install “TMCstepper” library in Arduino using the library manager.
+3. In the Arduino library manager, search for “TMCstepper” and install the library.
 4. Download the [GRBL_ESP32](https://github.com/bdring/Grbl_Esp32) main branch code.
 5. Unzip the file.
 6. Copy the folders in the Libraries folder into your Arduino IDE library directory.
-7. Inside of the GRBL_ESP32 directory, open config.h in Arduino
+7. Inside of the GRBL_ESP32 directory, open config.h in Arduino IDE.
     1. Change the CPU map to: CPU_MAP_TMC2130_PEN
     2. Uncomment the COREXY feature to enable it
     3. Save and close config.h
-8. Plug in you esp32, and set your board preferences to the following:
+8. Set your "tools" settings in Arduino IDE to the following:
 
-￼![](￼https://imgur.com/a/6SpwJMW)
+￼![Board flash settings](￼https://imgur.com/a/6SpwJMW)
 
-9. Run “Upload code”, and consult [this page](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-the-firmware) for troubleshooting.
+9. Open Grbl_Esp32 in the IDE and press "Upload code”.
+     1. Consult [this page](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-the-firmware) for troubleshooting.
 10. Mount the ESP32 and the drivers onto the board, being careful to note the orientation of the components.
 11. Plug in the power supply and find the wifi network GRBL_ESP. Login with pw 12345678.
 12. Load the provided GRBL firmware settings file.
