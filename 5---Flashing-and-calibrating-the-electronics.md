@@ -1,6 +1,6 @@
 1. Download the current version of the [Arduino IDE](https://www.arduino.cc/en/main/software).
 2. Install [ESP32 Board Manager](https://github.com/espressif/arduino-esp32/blob/master/docs/arduino-ide/boards_manager.md) in Arduino IDE's Board Manager.
-3. In the Arduino IDE's Library Manager, search for “TMCstepper” and install the library.
+3. In the Arduino IDE's Library Manager, search for “[TMCStepper](https://github.com/teemuatlut/TMCStepper)” and install the library.
 4. Download the [GRBL_ESP32](https://github.com/bdring/Grbl_Esp32) main branch code.
 5. Unzip the file.
 6. Copy the folders in the Libraries folder into your Arduino IDE library directory.
