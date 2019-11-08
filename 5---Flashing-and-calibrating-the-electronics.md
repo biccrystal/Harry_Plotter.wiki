@@ -9,7 +9,9 @@
     2. Uncomment the COREXY feature to enable it
     3. Save and close config.h
 8. Plug in you esp32, and set your board preferences to the following:
+
 ￼![](￼https://imgur.com/a/6SpwJMW)
+
 9. Run “Upload code”, and consult [this page](https://github.com/bdring/Grbl_Esp32/wiki/Compiling-the-firmware) for troubleshooting.
 10. Mount the ESP32 and the drivers onto the board, being careful to note the orientation of the components.
 11. Plug in the power supply and find the wifi network GRBL_ESP. Login with pw 12345678.
